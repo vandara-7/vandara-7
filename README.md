@@ -6,7 +6,7 @@ Hello! My name is **Teng Sovandara**. I am a first-year student at the **Cambodi
 
 I am studying **Cybersecurity** and developing my digital skills and knowledge of technology.
 
-## 📚 What I Have Learned
+## What I Have Learned
 
 Through my digital literacy learning journey, I have learned:
 
