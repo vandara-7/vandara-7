@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there 👋
 
 <!--
 **vandara-7/vandara-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
