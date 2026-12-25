@@ -3,9 +3,8 @@
 - I am a first-year Student at CADT in Phnom Penh.
 - I study Cyber Security .
 ## What I learned
--I learn C++ programming and Python.
--I learn about Networking Fundamention.
--I learn about how to use AI responsibility.
+-How to create repositories
+-How to write about README.
 ## Tools I used 
 -Zotero: Saved and cited sources
 -Chat GPT and Gemini: To explain me about something that I want to know.
