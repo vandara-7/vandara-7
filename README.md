@@ -11,3 +11,5 @@
 -Chat GPT and Gemini: To explain me about something that I want to know.
 ## Contact
 https://www.linkedin.com/in/sovandara-teng-75b847455
+
+⭐ *"Keep learning, keep improving, and never stop exploring technology."*
